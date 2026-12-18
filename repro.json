@@ -1,0 +1,79 @@
+[
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "name": "Ring outer",
+      "body_name": "Ring",
+      "operation": "new",
+      "radius": 6,
+      "height": 4.5
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "operation": "cut",
+      "radius": 4.25,
+      "height": 7,
+      "base": [
+        0,
+        0,
+        -1
+      ],
+      "name": "Hole 8.5"
+    }
+  },
+  {
+    "command": "solid.cylinder",
+    "params": {
+      "operation": "new",
+      "body_name": "Cap",
+      "name": "Cap 12",
+      "radius": 6,
+      "height": 1.5,
+      "base": [
+        0,
+        0,
+        4.5
+      ]
+    }
+  },
+  {
+    "command": "sketch.create",
+    "params": {
+      "plane": "XY",
+      "offset": 4.5,
+      "name": "Stem section"
+    }
+  },
+  {
+    "command": "sketch.circle.center",
+    "params": {
+      "center": [
+        0,
+        0
+      ],
+      "radius": 4
+    }
+  },
+  {
+    "command": "sketch.finish",
+    "params": {}
+  },
+  {
+    "command": "inspect.measure",
+    "params": {}
+  },
+  {
+    "command": "solid.extrude",
+    "params": {
+      "distance": -3,
+      "name": "Join stem",
+      "operation": "join"
+    }
+  },
+  {
+    "command": "inspect.measure",
+    "params": {}
+  }
+]
